@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=SCiP OS
+Description=SCP Foundation Site-02 Utilitarian Bootsplash
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/scp-os
+ScriptFile=/usr/share/plymouth/themes/scp-os/scp-os.script

@@ -1,0 +1,29 @@
+python3 - << 'PYEOF'
+p = "scipnet-mail/src/index.html"
+s = open(p, "r", encoding="utf-8").read()
+
+replacements = [
+    ('scipnet_mail_site02_v8', 'scipnet_mail_site02_v9'),
+    ('New Research Assignment: SCP-953 (Cell GR-18)', 'New Research Assignment: SCP-953 (953 Containment Chamber)'),
+    ('Containment Cell GR-18', 'the dedicated 953 Containment Chamber'),
+    ('for Cell GR-18', 'for 953 Containment Chamber'),
+    ('the new arrival in GR-18', "the new arrival in 953's Room"),
+    ('Keep him away from Cell GR-18', "Keep him away from 953's Room"),
+    ('the GR-18 corridor', "the 953 Containment Chamber wing"),
+    ('Quick question about the GR-18 intake clipboard??', "Quick question about 953's Room intake clipboard??"),
+    ('outside Cell GR-18', "outside 953's Room"),
+    ('Research Packet: SCP-953 Baseline Observation (GR-18)', 'Research Packet: SCP-953 Baseline Observation (953 Containment Chamber)'),
+    ('unloaded into Cell GR-18', 'unloaded into the dedicated 953 Containment Chamber'),
+    ('protocol for GR-18:', 'protocol for 953 Containment Chamber:'),
+    ('at Cell GR-18', "at 953's Room"),
+    ('Cell GR-18 — Initial Research Equipment Checklist', '953 Containment Chamber — Initial Research Equipment Checklist'),
+    ("for GR-18's observation deck:", "for 953 Containment Chamber's observation deck:"),
+]
+
+for old, new in replacements:
+    s = s.replace(old, new)
+
+assert "GR-18" not in s, "Stray GR-18 reference still present"
+open(p, "w", encoding="utf-8").write(s)
+print("Updated scipnet-mail/src/index.html successfully!")
+PYEOF

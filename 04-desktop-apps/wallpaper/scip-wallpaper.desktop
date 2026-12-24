@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=SCiP OS Wallpaper Loader
+Exec=/usr/local/bin/scp-set-wallpaper.sh
+OnlyShowIn=KDE;
+X-KDE-autostart-phase=2
+NoDisplay=true

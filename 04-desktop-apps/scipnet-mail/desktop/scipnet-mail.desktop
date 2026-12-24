@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=SCiPnet Mail
+Comment=SCP Foundation Secure Intranet Mail Client v5.4 [SITE-02]
+Exec=sh -c 'exec chromium --user-data-dir="$HOME/.config/scipnet-mail" --class=SCiPnetMail --app=file:///usr/share/scipnet-mail/index.html --window-size=1280,820'
+Icon=/usr/share/scipnet-mail/scp-icon.png
+StartupWMClass=SCiPnetMail
+Terminal=false
+Categories=Network;Email;

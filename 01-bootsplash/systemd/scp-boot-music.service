@@ -1,0 +1,13 @@
+[Unit]
+Description=SCiP OS Early Boot Audio
+After=sound.target
+Before=display-manager.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/mpv --no-video --audio-device=alsa/plughw:0,0 /usr/share/plymouth/themes/scp-os/boot-music.mp3
+StandardOutput=null
+StandardError=null
+
+[Install]
+WantedBy=multi-user.target

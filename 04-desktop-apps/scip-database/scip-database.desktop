@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=SCiPnet Database
+Comment=SCP Foundation Mainline Anomaly Database [SITE-02]
+Exec=sh -c 'exec chromium --user-data-dir="$HOME/.config/scip-database" --class=SCiPDatabase --app=https://scp-wiki.wikidot.com/ --window-size=1280,820'
+Icon=/usr/share/scipnet-mail/scp-icon.png
+StartupWMClass=SCiPDatabase
+Terminal=false
+Categories=Network;WebBrowser;

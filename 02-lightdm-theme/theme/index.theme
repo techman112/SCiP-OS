@@ -1,0 +1,6 @@
+[theme]
+name=scp
+description=SCiP OS Site-02 Secure Terminal Greeter
+engine=lightdm-webkit2-greeter
+url=index.html
+session=plasma
