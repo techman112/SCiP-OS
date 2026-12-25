@@ -6,10 +6,10 @@ Trigger: Ctrl+Alt+Shift+B | Override Passcode: O5-OVERRIDE
 import os
 import subprocess
 import sys
-from PyQt6.QtCore import Qt, QTimer, QPropertyAnimation, QEasingCurve
-from PyQt6.QtGui import QColor, QFont, QPainter, QPolygonF
-from PyQt6.QtCore import QPointF
-from PyQt6.QtWidgets import (
+from PyQt6.QtCore import Qt, QTimer, QPropertyAnimation, QEasingCurve # type: ignore
+from PyQt6.QtGui import QColor, QFont, QPainter, QPolygonF # type: ignore
+from PyQt6.QtCore import QPointF # type: ignore
+from PyQt6.QtWidgets import ( # type: ignore
     QApplication,
     QLabel,
     QLineEdit,
